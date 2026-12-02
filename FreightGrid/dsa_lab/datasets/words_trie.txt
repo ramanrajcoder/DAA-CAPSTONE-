@@ -1,0 +1,11 @@
+car
+card
+care
+cart
+cat
+dog
+dot
+dove
+trie
+tree
+trip

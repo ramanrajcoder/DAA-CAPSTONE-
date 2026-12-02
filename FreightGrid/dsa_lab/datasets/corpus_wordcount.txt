@@ -1,0 +1,5 @@
+the quick brown fox
+jumps over the lazy dog
+the dog barks and the fox runs
+parallel programs share work across workers
+map shuffle reduce
